@@ -1,0 +1,8 @@
+backend/
+frontend/
+*.class
+.env*
+node_modules/
+target/
+.DS_Store
+.idea/
